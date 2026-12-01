@@ -1,0 +1,209 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080b12;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    padding: 65px 20px 45px;
+
+    background: linear-gradient(
+        180deg,
+        #111a2b 0%,
+        #080b12 100%
+    );
+}
+
+.header h1 {
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.header h1 span {
+    color: #e63946;
+}
+
+.header p {
+    margin-top: 12px;
+    color: #9299a8;
+    font-size: 14px;
+}
+
+/* TEMPORADAS */
+
+.seasons-section {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.section-title {
+    margin-bottom: 30px;
+    border-left: 4px solid #e63946;
+    padding-left: 15px;
+}
+
+.section-title h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.section-title p {
+    color: #9299a8;
+    font-size: 14px;
+}
+
+.section-title strong {
+    color: #e63946;
+}
+
+/* GRID */
+
+.seasons-grid {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(260px, 300px)
+    );
+
+    gap: 25px;
+}
+
+/* CARD */
+
+.season-card {
+    background-color: #111722;
+    border: 1px solid #222c3b;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.season-card:hover {
+    transform: translateY(-6px);
+    border-color: #e63946;
+    box-shadow: 0 8px 25px #00000055;
+}
+
+.season-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMAÇÕES */
+
+.season-info {
+    padding: 20px;
+}
+
+.season-number {
+    color: #e63946;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.season-info h3 {
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.season-info p {
+    color: #9299a8;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* BOTÃO */
+
+.season-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+
+    background-color: #e63946;
+    color: white;
+
+    padding: 11px;
+    border-radius: 5px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.season-btn:hover {
+    background-color: #b92532;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 80px;
+
+    border-top: 1px solid #1d2633;
+
+    color: #646e7e;
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 45px 15px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .seasons-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .season-card {
+        max-width: 100%;
+    }
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.logo i {
+    color: #e63946;
+    font-size: 32px;
+}
